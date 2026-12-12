@@ -1,0 +1,73 @@
+# ---------- Environment / secrets ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---------- Node (frontend) ----------
+node_modules/
+dist/
+dist-ssr/
+build/
+.vite/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# ---------- Python (backend) ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ---------- RAG / vector store / DB artifacts ----------
+*.faiss
+*.index
+*.db
+vault.db
+faiss_index/
+embeddings/
+backend/data/
+backend/storage/
+storage/
+
+# ---------- Hardhat / Solidity ----------
+contracts/node_modules/
+contracts/artifacts/
+contracts/cache/
+contracts/typechain/
+contracts/typechain-types/
+contracts/coverage/
+artifacts/
+cache/
+typechain/
+typechain-types/
+coverage/
+coverage.json
+# Hardhat Ignition deployment artifacts
+contracts/ignition/deployments/
+
+# ---------- Editor / OS ----------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+.claude/ 
+
+# ---------- Submission package ----------
+submission/*.zip

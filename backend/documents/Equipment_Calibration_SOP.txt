@@ -1,0 +1,14 @@
+Equipment Calibration SOP
+Version 1.4 — Synthetic Healthcare/Lab Compliance sample document for SealVault.
+
+Purpose. This Standard Operating Procedure (SOP) defines calibration intervals, reference standards, and out-of-tolerance (OOT) handling for critical analytical and diagnostic laboratory instruments.
+
+Calibration schedule. Analytical balances must undergo daily verification checks with Class E2 weights and formal external calibration every 6 months. Single-channel and multi-channel micropipettes must be calibrated gravimetrically every 3 months. PCR thermal cyclers and ultra-low temperature (-80 °C) freezers must be calibrated annually.
+
+Reference standards. All calibration standards and certified reference weights must be traceable to the National Institute of Standards and Technology (NIST) or an equivalent ISO/IEC 17025 accredited metrology body. Calibration certificates must remain attached to the instrument logbook.
+
+Acceptance tolerances. Micropipettes must perform within ±1.0% accuracy and ≤0.5% precision at nominal volume. Analytical balances must meet ±0.1 mg repeatability at 100 g test load. Temperature-controlled chambers must hold setpoint within ±1.5 °C.
+
+Out-of-tolerance (OOT) procedure. Any instrument failing calibration must be immediately tagged "OUT OF SERVICE — DO NOT USE" and quarantined from sample testing. The Laboratory Quality Manager must open a Corrective and Preventive Action (CAPA) investigation within 48 hours to assess impact on samples analyzed since the last passing calibration.
+
+Calibration record retention. All calibration certificates, adjustment worksheets, and CAPA records must be preserved in the Quality Management System for at least 10 years after equipment retirement.

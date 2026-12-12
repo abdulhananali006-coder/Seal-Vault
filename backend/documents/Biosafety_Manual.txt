@@ -1,0 +1,14 @@
+Biosafety Manual
+Version 3.1 — Synthetic Healthcare/Lab Compliance sample document for SealVault.
+
+Purpose. This manual establishes mandatory containment practices, personal protective equipment (PPE) standards, and biohazard incident procedures for Biosafety Level 2 (BSL-2) clinical and research laboratories.
+
+Containment and access control. Access to BSL-2 laboratories is restricted to authorized personnel who have completed annual bloodborne pathogen and biosafety training. Laboratory doors must remain closed while work with infectious materials is in progress, and biohazard warning signage must be posted at every entry point.
+
+Personal protective equipment. Personnel must wear closed-toe shoes, fluid-resistant laboratory coats, nitrile gloves, and eye protection whenever handling human-derived specimens or potentially infectious agents. Lab coats and gloves must be removed before exiting the laboratory into administrative areas.
+
+Biosafety cabinet certification. Class II Biosafety Cabinets (BSCs) must be used for all procedures capable of generating aerosols, including centrifugation, vortexing, and sonication. Every BSC must be certified annually and after any relocation or HEPA filter replacement.
+
+Decontamination and waste disposal. Work surfaces must be decontaminated before and after each session using an EPA-registered tuberculocidal disinfectant or freshly prepared 10% household bleach with a minimum 10-minute contact time. Biohazardous solid waste must be autoclaved at 121 °C (15 psi) for at least 30 minutes prior to disposal.
+
+Exposure and spill response. Following a percutaneous needle stick or mucosal splash, personnel must wash the area immediately for 15 minutes and report the exposure to Occupational Health and the Biosafety Officer within 2 hours. Major spills outside a BSC must be evacuated for 30 minutes to allow aerosols to settle before cleanup.

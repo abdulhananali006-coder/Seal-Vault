@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+google-generativeai
+openai
+pdfplumber
+python-docx
+python-multipart
+numpy
+slowapi
+web3>=6.0.0

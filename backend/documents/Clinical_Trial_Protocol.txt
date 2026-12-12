@@ -1,0 +1,16 @@
+Clinical Trial Protocol
+Version 2.0 — Synthetic Healthcare/Lab Compliance sample document for SealVault.
+
+Purpose. This protocol defines the clinical governance, participant safety, and source documentation requirements for Phase II observational and interventional biomarker studies conducted at the facility.
+
+IRB and regulatory approval. No study procedure, recruitment activity, or specimen collection may begin until written approval is obtained from the Institutional Review Board (IRB) and the Principal Investigator has signed the protocol signature page.
+
+Informed consent. Written informed consent must be obtained from each participant prior to any screening procedure. A signed copy shall be provided to the participant and the original retained in the Investigator Site File.
+
+Eligibility criteria. Participants must be between 18 and 75 years of age, provide documented laboratory baseline results within 14 days prior to enrollment, and have no known contraindications listed in Appendix B.
+
+Investigational product storage. Study biologics and reference reagents must be stored in a monitored pharmaceutical refrigerator maintained between 2 °C and 8 °C, with continuous digital temperature logging and daily manual verification.
+
+Adverse event reporting. All non-serious adverse events (AEs) must be recorded in the electronic Case Report Form (eCRF) within 72 hours of awareness. Any Serious Adverse Event (SAE) must be reported to the Sponsor Safety Desk and IRB within 24 hours of first knowledge.
+
+Source data retention. All clinical source documents, signed consent forms, and raw laboratory printouts must be retained in tamper-evident archives for 15 years following formal study closure.
